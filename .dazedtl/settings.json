@@ -3,5 +3,9 @@
   "languages": {
     "source": "Japanese",
     "target": "English"
+  },
+  "gameUpdate": {
+    "repo": "sleeping-sister",
+    "written": "77dc1be98eb2a8c8aa116b1272e349a66acb63c5ee9c179ca3037c79aa590ac4"
   }
 }
