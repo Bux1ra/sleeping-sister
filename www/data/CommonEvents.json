@@ -316,7 +316,7 @@
                     19,
                     0,
                     4,
-                    "\"Sensitivity next:\" + $gameVariables.value(11);"
+                    "\"req pt:\" + $gameVariables.value(11);"
                 ]
             },
             {
